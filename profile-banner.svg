@@ -1,18 +1,23 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="230" viewBox="0 0 920 230" role="img" aria-labelledby="title desc">
   <title id="title">Safonov Ilya · Python backend</title>
-  <desc id="desc">Mint signals travel along three paths on a dark blue background.</desc>
+  <desc id="desc">Blue and violet signals travel along three paths and light up a central node.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#091123"/>
-      <stop offset="1" stop-color="#10243B"/>
+      <stop stop-color="#100D25"/>
+      <stop offset="1" stop-color="#171D47"/>
     </linearGradient>
     <radialGradient id="halo">
-      <stop stop-color="#2DD4BF" stop-opacity=".17"/>
-      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop stop-color="#7C5CFF" stop-opacity=".33"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#A6CBE9" opacity=".17"/>
+      <circle cx="2" cy="2" r="1" fill="#B5ADFF" opacity=".17"/>
     </pattern>
+    <filter id="glow" x="515" y="30" width="385" height="170" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3.3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
     <clipPath id="frame"><rect width="920" height="230" rx="22"/></clipPath>
   </defs>
   <style>@media (prefers-reduced-motion: reduce) { .signal { display: none; } }</style>
@@ -21,13 +26,13 @@
     <ellipse cx="780" cy="104" rx="320" ry="190" fill="url(#halo)"/>
     <path fill="url(#grid)" d="M510 0h410v230H510z"/>
     <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H862" stroke="#476B83"/>
-      <path d="M549 115H862" stroke="#67CFC3"/>
-      <path d="M574 173H643Q655 173 663 161L687 127Q695 115 707 115" stroke="#476B83"/>
-      <path d="M732 115H769Q781 115 789 103L808 76Q816 64 828 64H862" stroke="#476B83"/>
-      <path d="M732 115H769Q781 115 789 127L808 154Q816 166 828 166H862" stroke="#476B83"/>
+      <path d="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H862" stroke="#6C67A0"/>
+      <path d="M549 115H862" stroke="#8A83EC"/>
+      <path d="M574 173H643Q655 173 663 161L687 127Q695 115 707 115" stroke="#6C67A0"/>
+      <path d="M732 115H769Q781 115 789 103L808 76Q816 64 828 64H862" stroke="#6C67A0"/>
+      <path d="M732 115H769Q781 115 789 127L808 154Q816 166 828 166H862" stroke="#6C67A0"/>
     </g>
-    <g fill="#10243B" stroke="#8AE8D8" stroke-width="2">
+    <g fill="#171D47" stroke="#B6A8FF" stroke-width="2">
       <circle cx="574" cy="57" r="5"/>
       <circle cx="549" cy="115" r="5"/>
       <circle cx="574" cy="173" r="5"/>
@@ -36,20 +41,43 @@
       <circle cx="862" cy="166" r="5"/>
       <circle cx="732" cy="115" r="8"/>
     </g>
-    <g class="signal" fill="#BDFFED">
-      <circle r="3.5">
-        <animateMotion dur="5.8s" begin="-3s" repeatCount="indefinite" path="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H769Q781 115 789 103L808 76Q816 64 828 64H862"/>
+    <g class="signal" filter="url(#glow)">
+      <path d="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H769Q781 115 789 103L808 76Q816 64 828 64H862" pathLength="400" fill="none" stroke="#C2A5FF" stroke-width="4" stroke-linecap="round" stroke-dasharray="34 405" opacity=".88">
+        <animate attributeName="stroke-dashoffset" from="34" to="-400" dur="3.7s" begin="-0.2s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4.8" fill="#F1E9FF" stroke="#C2A5FF" stroke-width="1">
+        <animateMotion dur="3.7s" begin="-0.2s" repeatCount="indefinite" path="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H769Q781 115 789 103L808 76Q816 64 828 64H862"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.92;1" dur="3.7s" begin="-0.2s" repeatCount="indefinite"/>
       </circle>
-      <circle r="4">
-        <animateMotion dur="4.6s" begin="-1s" repeatCount="indefinite" path="M549 115H862"/>
+      <path d="M549 115H862" pathLength="400" fill="none" stroke="#90AEFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="34 405" opacity=".88">
+        <animate attributeName="stroke-dashoffset" from="34" to="-400" dur="4.1s" begin="-1.65s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4.8" fill="#F1E9FF" stroke="#90AEFF" stroke-width="1">
+        <animateMotion dur="4.1s" begin="-1.65s" repeatCount="indefinite" path="M549 115H862"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.92;1" dur="4.1s" begin="-1.65s" repeatCount="indefinite"/>
       </circle>
-      <circle r="3.5">
-        <animateMotion dur="6.4s" begin="-4s" repeatCount="indefinite" path="M574 173H643Q655 173 663 161L687 127Q695 115 707 115H769Q781 115 789 127L808 154Q816 166 828 166H862"/>
+      <path d="M574 173H643Q655 173 663 161L687 127Q695 115 707 115H769Q781 115 789 127L808 154Q816 166 828 166H862" pathLength="400" fill="none" stroke="#DDD0FF" stroke-width="4" stroke-linecap="round" stroke-dasharray="34 405" opacity=".88">
+        <animate attributeName="stroke-dashoffset" from="34" to="-400" dur="4.5s" begin="-3.4s" repeatCount="indefinite"/>
+      </path>
+      <circle r="4.8" fill="#F1E9FF" stroke="#DDD0FF" stroke-width="1">
+        <animateMotion dur="4.5s" begin="-3.4s" repeatCount="indefinite" path="M574 173H643Q655 173 663 161L687 127Q695 115 707 115H769Q781 115 789 127L808 154Q816 166 828 166H862"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.92;1" dur="4.5s" begin="-3.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="732" cy="115" r="9" fill="none" stroke="#C5A9FF" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="9;10;30;30" keyTimes="0;.14;.52;1" dur="3.5s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;0;0" keyTimes="0;.14;.52;1" dur="3.5s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="732" cy="115" r="9" fill="none" stroke="#8DA4FF" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="9;10;30;30" keyTimes="0;.14;.52;1" dur="3.5s" begin="0.25s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;.95;0;0" keyTimes="0;.14;.52;1" dur="3.5s" begin="0.25s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="732" cy="115" r="5" fill="#E9DDFF" opacity=".18">
+        <animate attributeName="opacity" values=".18;1;.18;.18" keyTimes="0;.14;.52;1" dur="3.5s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <text x="48" y="64" fill="#92EAD9" font-family="Menlo, Consolas, monospace" font-size="19" letter-spacing="2">PYTHON BACKEND</text>
-    <text x="45" y="126" fill="#F1F7FF" font-family="system-ui, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Safonov Ilya</text>
-    <text x="48" y="172" fill="#ADC6DB" font-family="system-ui, Arial, sans-serif" font-size="23">APIs, databases, and testing</text>
+    <text x="48" y="64" fill="#CBB8FF" font-family="Menlo, Consolas, monospace" font-size="19" letter-spacing="2">PYTHON BACKEND</text>
+    <text x="45" y="126" fill="#FAF7FF" font-family="system-ui, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Safonov Ilya</text>
+    <text x="48" y="172" fill="#C6C7E9" font-family="system-ui, Arial, sans-serif" font-size="23">APIs, databases, and testing</text>
   </g>
-  <rect x=".5" y=".5" width="919" height="229" rx="22" fill="none" stroke="#6384A0" stroke-opacity=".55"/>
+  <rect x=".5" y=".5" width="919" height="229" rx="22" fill="none" stroke="#8C7BCE" stroke-opacity=".55"/>
 </svg>
