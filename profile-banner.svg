@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="230" viewBox="0 0 920 230" role="img" aria-labelledby="title desc">
+  <title id="title">Safonov Ilya · Python backend</title>
+  <desc id="desc">Mint signals travel along three paths on a dark blue background.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#091123"/>
+      <stop offset="1" stop-color="#10243B"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#2DD4BF" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#A6CBE9" opacity=".17"/>
+    </pattern>
+    <clipPath id="frame"><rect width="920" height="230" rx="22"/></clipPath>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { .signal { display: none; } }</style>
+  <g clip-path="url(#frame)">
+    <rect width="920" height="230" fill="url(#background)"/>
+    <ellipse cx="780" cy="104" rx="320" ry="190" fill="url(#halo)"/>
+    <path fill="url(#grid)" d="M510 0h410v230H510z"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H862" stroke="#476B83"/>
+      <path d="M549 115H862" stroke="#67CFC3"/>
+      <path d="M574 173H643Q655 173 663 161L687 127Q695 115 707 115" stroke="#476B83"/>
+      <path d="M732 115H769Q781 115 789 103L808 76Q816 64 828 64H862" stroke="#476B83"/>
+      <path d="M732 115H769Q781 115 789 127L808 154Q816 166 828 166H862" stroke="#476B83"/>
+    </g>
+    <g fill="#10243B" stroke="#8AE8D8" stroke-width="2">
+      <circle cx="574" cy="57" r="5"/>
+      <circle cx="549" cy="115" r="5"/>
+      <circle cx="574" cy="173" r="5"/>
+      <circle cx="862" cy="64" r="5"/>
+      <circle cx="862" cy="115" r="5"/>
+      <circle cx="862" cy="166" r="5"/>
+      <circle cx="732" cy="115" r="8"/>
+    </g>
+    <g class="signal" fill="#BDFFED">
+      <circle r="3.5">
+        <animateMotion dur="5.8s" begin="-3s" repeatCount="indefinite" path="M574 57H643Q655 57 663 69L687 103Q695 115 707 115H769Q781 115 789 103L808 76Q816 64 828 64H862"/>
+      </circle>
+      <circle r="4">
+        <animateMotion dur="4.6s" begin="-1s" repeatCount="indefinite" path="M549 115H862"/>
+      </circle>
+      <circle r="3.5">
+        <animateMotion dur="6.4s" begin="-4s" repeatCount="indefinite" path="M574 173H643Q655 173 663 161L687 127Q695 115 707 115H769Q781 115 789 127L808 154Q816 166 828 166H862"/>
+      </circle>
+    </g>
+    <text x="48" y="64" fill="#92EAD9" font-family="Menlo, Consolas, monospace" font-size="19" letter-spacing="2">PYTHON BACKEND</text>
+    <text x="45" y="126" fill="#F1F7FF" font-family="system-ui, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Safonov Ilya</text>
+    <text x="48" y="172" fill="#ADC6DB" font-family="system-ui, Arial, sans-serif" font-size="23">APIs, databases, and testing</text>
+  </g>
+  <rect x=".5" y=".5" width="919" height="229" rx="22" fill="none" stroke="#6384A0" stroke-opacity=".55"/>
+</svg>
